@@ -1,0 +1,110 @@
+*{
+    margin-top: 3px;
+    padding: 0px;
+}
+
+p{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 1.5rem;
+}
+
+h1{
+    color:#ffffff;
+    font-family:'Franklin Gothic Medium';
+    padding-top:2%;
+}
+
+/* estilos para el encabezado */
+header {
+    background-color: black;
+    color: #c61212;
+    padding: 30px 40px; 
+}
+    
+
+/* estilos para el contenido principal */
+
+.seccion-roja {
+    background-color: #e70f0f;
+    padding-bottom: 400px;
+    margin: 0px;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 6rem;
+    margin-bottom: 12px;
+    font-family:'Franklin Gothic Medium';
+}
+
+.seccion-roja p {
+    font-family:Arial,sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color:#ffffff;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+img{
+     display: block;
+     margin: 0 auto;
+}
+
+
+main p{
+    color:#000000;
+    font-family:Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.4;
+      text-align: center;
+      padding: 20px 40px;
+}
+
+.seccion-negra{
+    background-color: #000000;
+    color: white;
+    padding: 10px;
+    min-height: 100px;
+}
+
+
+.seccion-negra h4{
+    color:#ffffff;
+    font-family:'Franklin Gothic Medium';
+    font-size:2rem;
+}
+
+.seccion-negra p{
+    color:#ffffff;
+    font-family:Arial,sans-serif;
+    font-size:1rem;
+    line-height:1.4;
+}
+
+h4{
+    color:#000000;
+    font-family:'Franklin Gothic Medium';
+    font-weight:bolder;
+    font-size:2rem
+}
+
+h5{
+    color:#000000;
+    font-family:'Franklin Gothic Medium';
+    font-size: 2rem;
+}
+
+h6{
+    color:#000000;
+    font-family:'Franklin Gothic Medium';
+    font-size: 2rem;
+    margin-bottom:1%;
+}
+
+h7{
+    color:#000000;
+    font-family:'Franklin Gothic Medium';
+    font-size: 2rem;
+
+}
